@@ -7,7 +7,26 @@
     <title>web-app</title>
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app" class="p-8 font-sans">
+      <h1 class="text-2xl font-bold mb-4">Kalkulator Dni Urodzin</h1>
+      
+      <form id="birthday-form" class="flex flex-col items-start gap-4">
+        <label for="bday-input">Wybierz datę urodzenia:</label>
+        <input type="date" id="bday-input" class="border border-gray-400 p-2 rounded" required>
+        
+        <button type="submit" class="bg-blue-300 p-4 rounded text-black font-semibold">
+          Oblicz dni
+        </button>
+      </form>
+
+      <dialog id="result-dialog" class="bg-gray-200 text-red-600 p-8 rounded-lg relative shadow-xl backdrop:bg-black/50">
+        <button id="close-dialog" type="button" class="absolute top-2 right-4 text-xl font-bold text-gray-700 hover:text-black">
+          x
+        </button>
+        <p id="dialog-content" class="text-lg"></p>
+      </dialog>
+    </div>
+    
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
