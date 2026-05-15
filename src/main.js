@@ -12,11 +12,9 @@ document.querySelector('#app').innerHTML = `
     <img src="${viteLogo}" class="vite" alt="Vite logo" />
   </div>
   <div>
-<<<<<<< HEAD
+
     <h1 class="text-2xl text-red-400">Get Started</h1>
-=======
-    <h1>Get started</h1>
->>>>>>> 4c159950d5fffc7053771e807151992726c80a7d
+
     <p>Edit <code>src/main.js</code> and save to test <code>HMR</code></p>
   </div>
   <button id="counter" type="button" class="counter"></button>
