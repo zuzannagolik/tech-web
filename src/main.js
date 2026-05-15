@@ -13,7 +13,7 @@ document.querySelector('#app').innerHTML = `
   </div>
   <div>
 
-    <h1 class="text-2xl text-red-400">Get Started</h1>
+    <h1 class="text-2xl !text-red-400">Get Started</h1>
 
     <p>Edit <code>src/main.js</code> and save to test <code>HMR</code></p>
   </div>
