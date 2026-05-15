@@ -10,9 +10,12 @@
   },
   "devDependencies": {
     "vite": "^8.0.12"
+<<<<<<< HEAD
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.0",
     "tailwindcss": "^4.3.0"
+=======
+>>>>>>> 4c159950d5fffc7053771e807151992726c80a7d
   }
 }
